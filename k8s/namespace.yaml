@@ -1,0 +1,7 @@
+apiVersion: v1
+kind: Namespace
+metadata:
+  name: ai-tasks
+  labels:
+    app.kubernetes.io/part-of: ai-task-platform
+    environment: production
