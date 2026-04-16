@@ -18,7 +18,7 @@ spec:
     spec:
       containers:
         - name: backend
-          image: your-dockerhub-username/ai-tasks-backend:latest
+          image: govindghosh0/ai-tasks-backend:latest
           ports:
             - containerPort: 5000
           envFrom:

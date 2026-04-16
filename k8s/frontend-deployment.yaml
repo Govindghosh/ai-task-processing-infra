@@ -18,7 +18,7 @@ spec:
     spec:
       containers:
         - name: frontend
-          image: your-dockerhub-username/ai-tasks-frontend:latest
+          image: govindghosh0/ai-tasks-frontend:latest
           ports:
             - containerPort: 80
           resources:
