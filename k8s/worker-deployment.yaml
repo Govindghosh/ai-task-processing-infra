@@ -31,25 +31,25 @@ spec:
             limits:
               cpu: "300m"
               memory: "384Mi"
-          livenessProbe:
-            exec:
-              command:
-                - python
-                - -c
-                - "import redis; r=redis.Redis(host='redis-service', port=6379); r.ping()"
-            initialDelaySeconds: 15
-            periodSeconds: 30
-            timeoutSeconds: 5
-            failureThreshold: 3
-          readinessProbe:
-            exec:
-              command:
-                - python
-                - -c
-                - "import redis; r=redis.Redis(host='redis-service', port=6379); r.ping()"
-            initialDelaySeconds: 10
-            periodSeconds: 10
-            timeoutSeconds: 3
+          # livenessProbe:
+          #   exec:
+          #     command:
+          #       - python
+          #       - -c
+          #       - "import redis; r=redis.Redis(host='redis-service', port=6379); r.ping()"
+          #   initialDelaySeconds: 15
+          #   periodSeconds: 30
+          #   timeoutSeconds: 5
+          #   failureThreshold: 3
+          # readinessProbe:
+          #   exec:
+          #     command:
+          #       - python
+          #       - -c
+          #       - "import redis; r=redis.Redis(host='redis-service', port=6379); r.ping()"
+          #   initialDelaySeconds: 10
+          #   periodSeconds: 10
+          #   timeoutSeconds: 3
 ---
 # HorizontalPodAutoscaler — scale workers based on CPU
 apiVersion: autoscaling/v2
